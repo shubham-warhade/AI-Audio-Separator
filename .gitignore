@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env
+
+# PyCharm
+.idea/
+
+# Streamlit cache
+.streamlit/
+
+# Generated folders
+uploads/
+outputs/
+history/
+separated/
+
+# Audio files
+*.mp3
+*.wav
+
+# FFmpeg folder
+ffmpeg-8.1.2-essentials_build/
+
+# Installer files
+*.exe
+
+# OS files
+.DS_Store
+Thumbs.db
