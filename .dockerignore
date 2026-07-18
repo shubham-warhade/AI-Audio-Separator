@@ -1,0 +1,37 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Git
+.git/
+.gitignore
+
+# IDE
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated folders
+uploads/
+outputs/
+history/
+separated/
+
+# Model cache (if you don't want to include downloaded models)
+models/
+
+# Audio files
+*.wav
+*.mp3
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
